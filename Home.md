@@ -36,5 +36,10 @@ Abstractions - https://medium.com/@viktor.kukurba/object-oriented-programming-in
  https://www.youtube.com/watch?v=XRC0hOh4UGY
  
  
- 
+##  create react app without create-react-app 
+https://medium.com/@JamesDinnes/why-you-should-stop-using-creat-react-app-18410ce94e64
+
+
+
+
  
