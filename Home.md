@@ -40,6 +40,93 @@ Abstractions - https://medium.com/@viktor.kukurba/object-oriented-programming-in
 https://medium.com/@JamesDinnes/why-you-should-stop-using-creat-react-app-18410ce94e64
 
 
+## install and configure apache on windows 
+https://www.sitepoint.com/how-to-install-apache-on-windows/
 
+## install and configure apache on mac 
+https://medium.com/@crmcmullen/how-to-install-apache-on-macos-10-13-high-sierra-and-10-14-mojave-using-homebrew-3cb6bf6e3cd4
+
+## Web accessability 
+https://www.youtube.com/watch?v=20SHvU2PKsM\
+
+## building similar application for XT10X series 
+
+https://woodmart.xtemos.com/demo-organic/demo/organic/
+https://www.portotheme.com/wordpress/porto/shop35/
+https://xstore.8theme.com/demos/organic/
+
+## for style guide and validation
+https://validator.w3.org/
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+https://www.w3.org/Style/Examples/007/
+
+## accessebility and WCAG
+https://www.w3.org/WAI/WCAG21/Understanding/conformance#levels
+https://www.w3.org/WAI/WCAG21/Understanding/conformance#dfn-conforming-alternate-version
+https://www.w3.org/TR/wai-aria-1.1/img/rdf_model.svg
+https://www.w3.org/TR/wai-aria-practices-1.1/#button
+
+## conditional rules
+https://www.geeksforgeeks.org/css-conditional-rules/
+
+## Patterns 
+https://developers.google.com/web/fundamentals/design-and-ux/responsive/patterns
+
+## Patterns - ppt 
+https://www.slideshare.net/theresaneil/mobile-design-strategic-solutions/69-Whats_the_pattern
+
+## Test Mobile Friendly 
+https://search.google.com/test/mobile-friendly
+
+https://csslayout.io/patterns/
+
+## reference day8
+https://developers.google.com/web/updates/2016/12/lighthouse-dbw
+https://developers.google.com/web/tools/chrome-devtools/console/log
+https://developers.google.com/web/updates/2016/12/lighthouse-dbw
+https://developer.mozilla.org/en-US/docs/Web/API/console
+
+## reference day11
+https://elad.medium.com/normalize-css-or-css-reset-9d75175c5d1e
+https://github.com/necolas/normalize.css/blob/master/normalize.css
+https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods
+https://jsonplaceholder.typicode.com/posts/1
+
+## cors: 
+https://medium.com/@baphemot/understanding-cors-18ad6b478e2b
+
+##Promise: 
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+##Cross Browser Issues
+https://www.lambdatest.com/blog/fixing-javascript-cross-browser-compatibility-issues/
+
+## Common JS Problems 
+https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/JavaScript
+
+## Strict Mode
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode
+
+## tools
+https://tenon.io
+https://wave.webaim.org/
+
+## less
+http://lesscss.org
+
+## sass/scss
+https://sass-lang.com/install
+https://sass-lang.com/libsass#go
+https://www.slideshare.net/jonathandean/introduction-to-sass
+
+## submitting-form
+https://jsbin.com/saduresago/edit?html,output
+
+## bootstrap
+https://getbootstrap.com/docs/5.0/utilities/spacing/
+
+## jquery
+https://code.jquery.com/jquery-3.5.1.js
 
  
