@@ -132,3 +132,8 @@ https://code.jquery.com/jquery-3.5.1.js
 
 ## React Performance using lazy loading 
 https://blog.bitsrc.io/improve-react-performance-using-lazy-loading-and-suspense-933903171954
+
+
+## SSR (Srever side rendering -github repo) 
+https://github.com/satansdeer/ssr-example.git
+
