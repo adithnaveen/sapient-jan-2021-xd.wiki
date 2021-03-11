@@ -141,4 +141,7 @@ https://github.com/satansdeer/ssr-example.git
 https://www.twilio.com/blog/asynchronous-javascript-reactivex-rxjs-observables-nodejs
 https://github.com/maciejtreder/asynchronous-javascript
 
+## authenticating with passport 
+https://www.youtube.com/watch?v=-RCnNyD0L-s
+https://github.com/WebDevSimplified/Nodejs-Passport-Login
 
