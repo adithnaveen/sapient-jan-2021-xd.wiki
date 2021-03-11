@@ -137,3 +137,6 @@ https://blog.bitsrc.io/improve-react-performance-using-lazy-loading-and-suspense
 ## SSR (Srever side rendering -github repo) 
 https://github.com/satansdeer/ssr-example.git
 
+## reactive js 
+https://www.twilio.com/blog/asynchronous-javascript-reactivex-rxjs-observables-nodejs
+
